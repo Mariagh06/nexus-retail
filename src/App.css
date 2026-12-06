@@ -1,0 +1,249 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fff7fa;
+  color: #59434e;
+}
+
+/* CABECERA */
+header {
+  background: #f4dce6;
+  padding: 25px 8%;
+  box-shadow: 0 3px 12px #d9aebd40;
+}
+
+header nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+header nav a {
+  color: #765464;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  color: #c47d9b;
+}
+
+/* PORTADA */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #f8e8ee, #f1d2df);
+  color: #684b59;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  margin-bottom: 30px;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.boton {
+  display: inline-block;
+  background: #d99ab3;
+  color: white;
+  padding: 14px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.boton:hover {
+  background: #bd7895;
+  transform: translateY(-2px);
+}
+
+/* SOLUCIONES */
+.soluciones {
+  padding: 70px 20px;
+  text-align: center;
+}
+
+.soluciones h2 {
+  margin-bottom: 35px;
+  font-size: 30px;
+  color: #a76e87;
+}
+
+.tarjetas {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.tarjetas article {
+  background: white;
+  padding: 35px;
+  width: 280px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px #d9aebd40;
+  border: 1px solid #f3dce5;
+}
+
+.tarjetas h3 {
+  margin-bottom: 15px;
+  color: #bd7895;
+  font-size: 22px;
+}
+
+.tarjetas p {
+  line-height: 1.7;
+}
+
+/* CONTACTO */
+.contacto {
+  text-align: center;
+  padding: 55px 20px;
+  background: #f8e8ee;
+}
+
+.contacto h2 {
+  margin-bottom: 15px;
+  color: #a76e87;
+}
+
+/* PIE DE PÁGINA */
+footer {
+  background: #d9adbf;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* MÓVILES */
+@media (max-width: 600px) {
+  .hero {
+    padding: 70px 20px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  header nav {
+    justify-content: center;
+    gap: 18px;
+  }
+}
+
+/* Ajustes del diseño */
+.hero h1 {
+  line-height: 1.2;
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 0 15px;
+  text-align: center;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* PALETA ROSA PASTEL NEXUS */
+
+:root {
+  --rosa-fondo: #fff5f8;
+  --rosa-claro: #f9dce6;
+  --rosa-medio: #e9a9bf;
+  --rosa-oscuro: #9b536d;
+  --texto: #51434a;
+}
+
+body {
+  background: var(--rosa-fondo);
+  color: var(--texto);
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background: var(--rosa-claro);
+  padding: 25px;
+  border-bottom: 2px solid #f1c5d4;
+}
+
+header a {
+  color: var(--rosa-oscuro);
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 12px;
+}
+
+.hero {
+  background: linear-gradient(
+    135deg,
+    #fff5f8,
+    #f9dce6
+  );
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  color: var(--rosa-oscuro);
+  line-height: 1.2;
+}
+
+.hero p {
+  color: var(--texto);
+}
+
+button,
+.hero a {
+  background: var(--rosa-medio);
+  color: white;
+  padding: 14px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  border: none;
+}
+
+.footer {
+  background: var(--rosa-claro);
+  color: var(--rosa-oscuro);
+  padding: 35px 20px;
+  text-align: center;
+}
+.footer-enlaces {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.footer-enlaces a {
+  text-decoration: none;
+  color: #80616b;
+}
+
+.footer-enlaces a:hover {
+  text-decoration: underline;
+}
